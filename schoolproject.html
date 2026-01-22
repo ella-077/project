@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Project</title>
+    <style>
+        body{
+            background-color: black;
+        }
+
+            nav{
+            display: flex;
+            justify-content: right;
+            text-align: center;
+          padding-right: 90px;
+        }
+        nav ul{
+           display:flex;
+            list-style-type: none;
+        }
+        nav ul li{
+            margin-right: 70px;
+            color: white;
+            font-family: Arial,sans-serif;
+            font-size: 20px;
+           display: inline-block;
+            margin-top: 25px;
+        }
+        select{
+            color: white;
+            background-color: black;
+            border: none;
+            font-size: 20px;
+        }
+        p{
+            color: white;
+            margin-right: 500px;
+            margin-top:25px;
+             font-family: Arial,sans-serif;
+            font-size: 40px;
+        }
+        .Home{
+            color: red;
+        }
+        .GS{
+            background-color: red;
+            border-radius: 20px;
+            padding:12px;
+            width: 130px;
+            height: 20px;
+            margin-top: 12px;
+        }
+
+        .image {
+            background-image: url("man-515518_1280.jpg");
+            width: 40%;
+            background-repeat: no-repeat;
+            transform: scale(1.3);
+            margin-left: 1000px;
+            height: 710px;
+
+        }
+
+        .text1{
+            color: white;
+           font-size:50px;
+             position:relative;
+            margin-top:90px;
+            top:35%;
+            font-family: Arial,sans-serif;
+            font-weight: bolder;
+        }
+        .text2{
+            color: white;
+          margin-left:150px;
+            font-size: 25px;
+            position:relative;
+            top:35%;
+            font-family: Arial,sans-serif;
+
+        }
+        .text2, .Developer{
+            display: inline-block;
+            position:relative;
+        }
+        .Developer{
+            color: red;
+            text-decoration: underline;
+        }
+       .icons{
+           color:white;
+           position: relative;
+          margin-top:33%;
+           margin-left: 100px;
+       }
+       i{
+           margin: 7px;
+           font-size:25px;
+           background-color:rgba(128, 128, 128, 0.5);
+           border-radius: 100px;
+         padding:10px;
+       }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<nav>
+    <p>Craftivo</p>
+    <ul>
+        <li class="Home">Home</li>
+        <li>About</li>
+        <li>Resume</li>
+        <li>Services</li>
+        <li>Portfolio</li>
+        <li><select>
+            <option>Dropdown</option>
+        </select></li>
+        <li>Contact</li>
+        <li class="GS">Get Started</li>
+    </ul>
+</nav>
+<div class="image">
+<div class="text1">Hi, I'm Alex Morgan</div>
+    <div class="text2">I'm a <div class="Developer">Developer</div></div>
+   <div class="icons">
+       <i class="fa-brands fa-x-twitter"></i>
+       <i class="fa-brands fa-facebook"></i>
+       <i class="fa-brands fa-instagram"></i>
+       <i class="fa-brands fa-linkedin"></i>
+   </div>
+</div>
+
+
+</body>
+</html>
